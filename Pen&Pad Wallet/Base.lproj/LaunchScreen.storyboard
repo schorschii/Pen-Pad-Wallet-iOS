@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="15400" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15404"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController id="01J-lp-oVM" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="launch_background" translatesAutoresizingMaskIntoConstraints="NO" id="hfQ-xe-x60">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="logo_wallet" translatesAutoresizingMaskIntoConstraints="NO" id="6ej-yB-7rp">
+                                <rect key="frame" x="0.0" y="44" width="414" height="818"/>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="6ej-yB-7rp" secondAttribute="trailing" id="27k-3K-nWP"/>
+                            <constraint firstItem="6ej-yB-7rp" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="4ZA-Jl-ZRU"/>
+                            <constraint firstItem="hfQ-xe-x60" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="7iS-bt-cyr"/>
+                            <constraint firstAttribute="trailing" secondItem="hfQ-xe-x60" secondAttribute="trailing" id="IO1-yl-17A"/>
+                            <constraint firstItem="6ej-yB-7rp" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="QBY-mo-X3z"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="6ej-yB-7rp" secondAttribute="bottom" id="XBD-Mq-5ZM"/>
+                            <constraint firstItem="hfQ-xe-x60" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" id="d3n-Ls-9Ah"/>
+                            <constraint firstAttribute="bottom" secondItem="hfQ-xe-x60" secondAttribute="bottom" id="stW-Gb-FL5"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="52.173913043478265" y="375"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="logo_wallet" width="128" height="128"/>
+        <image name="launch_background" width="1600" height="1146"/>
+    </resources>
+</document>

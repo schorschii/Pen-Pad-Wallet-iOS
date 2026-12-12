@@ -1,0 +1,391 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		56188D75225BCA9400531370 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56188D74225BCA9400531370 /* AppDelegate.swift */; };
+		56188D7C225BCA9600531370 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 56188D7B225BCA9600531370 /* Assets.xcassets */; };
+		56188D7F225BCA9600531370 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 56188D7D225BCA9600531370 /* LaunchScreen.storyboard */; };
+		56188D90225BCA9600531370 /* Wallet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56188D91225BCA9600531370 /* Wallet.swift */; };
+		56188D92225BCA9600531370 /* Inventory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56188D93225BCA9600531370 /* Inventory.swift */; };
+		56188D96225BCA9600531370 /* WalletViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56188D97225BCA9600531370 /* WalletViews.swift */; };
+		56188D98225BCA9600531370 /* WalletViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56188D99225BCA9600531370 /* WalletViewController.swift */; };
+		56188DA0225BCA9600531370 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 56188DA1225BCA9600531370 /* Localizable.strings */; };
+		56188DA3225BCA9600531370 /* ItemTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56188DA4225BCA9600531370 /* ItemTransfer.swift */; };
+		56188DA5225BCA9600531370 /* SendViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56188DA6225BCA9600531370 /* SendViewController.swift */; };
+		56188DA7225BCA9600531370 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 56188DA8225BCA9600531370 /* InfoPlist.strings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		56188D71225BCA9400531370 /* Pen&Pad Wallet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Pen&Pad Wallet.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		56188D74225BCA9400531370 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		56188D7B225BCA9600531370 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		56188D7E225BCA9600531370 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		56188D80225BCA9600531370 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		56188D91225BCA9600531370 /* Wallet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wallet.swift; sourceTree = "<group>"; };
+		56188D93225BCA9600531370 /* Inventory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inventory.swift; sourceTree = "<group>"; };
+		56188D97225BCA9600531370 /* WalletViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletViews.swift; sourceTree = "<group>"; };
+		56188D99225BCA9600531370 /* WalletViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletViewController.swift; sourceTree = "<group>"; };
+		56188DA2225BCA9600531370 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
+		56188DA4225BCA9600531370 /* ItemTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemTransfer.swift; sourceTree = "<group>"; };
+		56188DA6225BCA9600531370 /* SendViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SendViewController.swift; sourceTree = "<group>"; };
+		56188DA9225BCA9600531370 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		56188D6E225BCA9400531370 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		56188D68225BCA9400531370 = {
+			isa = PBXGroup;
+			children = (
+				56188D73225BCA9400531370 /* Pen&Pad Wallet */,
+				56188D72225BCA9400531370 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		56188D72225BCA9400531370 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				56188D71225BCA9400531370 /* Pen&Pad Wallet.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		56188D73225BCA9400531370 /* Pen&Pad Wallet */ = {
+			isa = PBXGroup;
+			children = (
+				56188D7D225BCA9600531370 /* LaunchScreen.storyboard */,
+				56188DA1225BCA9600531370 /* Localizable.strings */,
+				56188DA8225BCA9600531370 /* InfoPlist.strings */,
+				56188D74225BCA9400531370 /* AppDelegate.swift */,
+				56188DA4225BCA9600531370 /* ItemTransfer.swift */,
+				56188DA6225BCA9600531370 /* SendViewController.swift */,
+				56188D91225BCA9600531370 /* Wallet.swift */,
+				56188D93225BCA9600531370 /* Inventory.swift */,
+				56188D97225BCA9600531370 /* WalletViews.swift */,
+				56188D99225BCA9600531370 /* WalletViewController.swift */,
+				56188D7B225BCA9600531370 /* Assets.xcassets */,
+				56188D80225BCA9600531370 /* Info.plist */,
+			);
+			path = "Pen&Pad Wallet";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		56188D70225BCA9400531370 /* Pen&Pad Wallet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 56188D83225BCA9600531370 /* Build configuration list for PBXNativeTarget "Pen&Pad Wallet" */;
+			buildPhases = (
+				56188D6D225BCA9400531370 /* Sources */,
+				56188D6E225BCA9400531370 /* Frameworks */,
+				56188D6F225BCA9400531370 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pen&Pad Wallet";
+			productName = "Pen&Pad Wallet";
+			productReference = 56188D71225BCA9400531370 /* Pen&Pad Wallet.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		56188D69225BCA9400531370 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1020;
+				LastUpgradeCheck = 2660;
+				ORGANIZATIONNAME = "Georg Sieber";
+				TargetAttributes = {
+					56188D70225BCA9400531370 = {
+						CreatedOnToolsVersion = 10.2;
+					};
+				};
+			};
+			buildConfigurationList = 56188D6C225BCA9400531370 /* Build configuration list for PBXProject "Pen&Pad Wallet" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				de,
+			);
+			mainGroup = 56188D68225BCA9400531370;
+			productRefGroup = 56188D72225BCA9400531370 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				56188D70225BCA9400531370 /* Pen&Pad Wallet */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		56188D6F225BCA9400531370 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56188D7F225BCA9600531370 /* LaunchScreen.storyboard in Resources */,
+				56188DA0225BCA9600531370 /* Localizable.strings in Resources */,
+				56188DA7225BCA9600531370 /* InfoPlist.strings in Resources */,
+				56188D7C225BCA9600531370 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		56188D6D225BCA9400531370 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56188D75225BCA9400531370 /* AppDelegate.swift in Sources */,
+				56188DA3225BCA9600531370 /* ItemTransfer.swift in Sources */,
+				56188DA5225BCA9600531370 /* SendViewController.swift in Sources */,
+				56188D90225BCA9600531370 /* Wallet.swift in Sources */,
+				56188D92225BCA9600531370 /* Inventory.swift in Sources */,
+				56188D96225BCA9600531370 /* WalletViews.swift in Sources */,
+				56188D98225BCA9600531370 /* WalletViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		56188D7D225BCA9600531370 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				56188D7E225BCA9600531370 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		56188DA1225BCA9600531370 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				56188DA2225BCA9600531370 /* de */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		56188DA8225BCA9600531370 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				56188DA9225BCA9600531370 /* de */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		56188D81225BCA9600531370 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 96G8V7UY3M;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		56188D82225BCA9600531370 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 96G8V7UY3M;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		56188D84225BCA9600531370 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "Pen&Pad Wallet/Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "systems.sieber.pen-pad-wallet";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		56188D85225BCA9600531370 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "Pen&Pad Wallet/Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "systems.sieber.pen-pad-wallet";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		56188D6C225BCA9400531370 /* Build configuration list for PBXProject "Pen&Pad Wallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56188D81225BCA9600531370 /* Debug */,
+				56188D82225BCA9600531370 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		56188D83225BCA9600531370 /* Build configuration list for PBXNativeTarget "Pen&Pad Wallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56188D84225BCA9600531370 /* Debug */,
+				56188D85225BCA9600531370 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 56188D69225BCA9400531370 /* Project object */;
+}
